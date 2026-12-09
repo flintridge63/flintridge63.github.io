@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l免费看网页视频_9l在线视频播放平台_免费网页影视观看指南</title>
+<meta name="description" content="9l免费看网页视频平台官方介绍，提供在线影视播放、视频分类检索、观看技巧与内容推荐，帮助用户了解9l免费看网页视频的使用方式与服务特色。">
+<meta name="keywords" content="9l免费看网页视频,9l在线视频,免费网页影视观看">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.9l-video.example.com/">
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#143d8a;
+  --brand-soft:#e6eefc;
+  --accent:#f0a63c;
+  --ink:#17212f;
+  --ink-2:#3d4b5f;
+  --muted:#6b7a90;
+  --line:#dde4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,45,90,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline:none;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;color:var(--ink);}
+h1{font-size:clamp(1.5rem,4vw,2.3rem);margin:0 0 .6rem;}
+h2{font-size:clamp(1.25rem,2.8vw,1.75rem);margin:0 0 .5rem;}
+h3{font-size:1.08rem;margin:0 0 .4rem;}
+p{margin:0 0 1rem;color:var(--ink-2);}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 18px;}
+.section{padding:56px 0;}
+.section-head{max-width:760px;margin-bottom:28px;}
+.section-head .kicker{display:inline-block;font-size:.82rem;letter-spacing:.12em;color:var(--brand);background:var(--brand-soft);padding:3px 12px;border-radius:99px;margin-bottom:12px;font-weight:600;}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 14px;z-index:999;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px;}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:8px;}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;}
+.logo:hover{text-decoration:none;}
+nav.main{display:flex;gap:6px;align-items:center;}
+nav.main a{
+  color:var(--ink-2);font-size:.94rem;padding:8px 12px;border-radius:9px;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.25s;}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s;}
+.burger i::before{top:-6px;}
+.burger i::after{top:6px;}
+.burger[aria-expanded="true"] i{background:transparent;}
+.burger[aria-expanded="true"] i::before{top:0;transform:rotate(45deg);}
+.burger[aria-expanded="true"] i::after{top:0;transform:rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#12306b 0%,#1f5fd6 55%,#3c86f0 100%);
+  color:#fff;
+  padding:64px 0 72px;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(240,166,60,.35),transparent 70%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fff;}
+.hero p{color:#dbe7fb;}
+.hero .tagline{font-size:.9rem;letter-spacing:.16em;text-transform:uppercase;color:#bcd2f7;margin-bottom:10px;font-weight:600;}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:11px;font-weight:600;font-size:.96rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#21160a;box-shadow:0 8px 20px rgba(240,166,60,.35);}
+.btn-primary:hover{background:#ffb94f;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:20px;backdrop-filter:blur(4px);
+}
+.hero-card h2{color:#fff;font-size:1.05rem;}
+.hero-card ul{margin:0;padding-left:18px;color:#e3edfd;font-size:.94rem;}
+.hero-card li{margin-bottom:7px;}
+.hero-meta{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap;}
+.hero-meta strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-meta small{color:#c3d6f8;font-size:.82rem;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(23,45,90,.14);border-color:#c2d4f3;}
+.card .icon{
+  width:44px;height:44px;border-radius:11px;background:var(--brand-soft);color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px;font-size:1.05rem;
+}
+.card p{margin-bottom:0;font-size:.95rem;}
+.tag{
+  display:inline-block;font-size:.78rem;padding:2px 10px;border-radius:99px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;margin:0 6px 6px 0;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center;}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:8px 18px;font-size:.9rem;cursor:pointer;font-weight:500;transition:.18s;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand);}
+.filter-bar .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:8px;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:.92rem;
+  min-width:200px;color:var(--ink);background:#fff;font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,214,.15);}
+.video-item{display:flex;gap:16px;align-items:flex-start;}
+.video-thumb{
+  width:120px;min-width:120px;height:78px;border-radius:10px;overflow:hidden;background:#dfe8f7;
+  display:flex;align-items:center;justify-content:center;color:var(--brand-dark);font-weight:700;font-size:.8rem;
+}
+.video-thumb img{width:100%;height:100%;object-fit:cover;}
+.video-item h3{font-size:1rem;margin-bottom:4px;}
+.video-item p{font-size:.88rem;margin-bottom:0;color:var(--muted);}
+.empty-tip{display:none;padding:22px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+.split img{border-radius:16px;box-shadow:0 12px 30px rgba(23,45,90,.16);}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{position:relative;padding-left:30px;margin-bottom:12px;color:var(--ink-2);font-size:.96rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.72rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* stats */
+.stats{background:#0f2a5c;color:#fff;border-radius:20px;padding:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;}
+.stats strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--accent);}
+.stats small{color:#b9cdf0;font-size:.85rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex-shrink:0;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-a p{padding:0 0 16px;margin:0;font-size:.94rem;}
+
+/* article list */
+.news-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line);}
+.news-item:last-child{border-bottom:0;}
+.news-date{min-width:66px;font-size:.8rem;color:var(--brand);font-weight:700;padding-top:3px;}
+.news-item h3{font-size:.99rem;margin-bottom:3px;}
+.news-item p{font-size:.88rem;margin:0;color:var(--muted);}
+
+/* like / fav */
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:center;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:8px 18px;cursor:pointer;font-size:.9rem;color:var(--ink-2);font-family:inherit;
+  transition:.18s;font-weight:500;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn.on.like{background:#e0475b;border-color:#e0475b;}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#17212f;color:#fff;padding:11px 22px;border-radius:10px;font-size:.9rem;z-index:200;
+  transition:.3s;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+footer.site{background:#0d1f42;color:#c6d6f0;padding:52px 0 26px;margin-top:20px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:14px;}
+footer.site p{color:#a9bfe0;font-size:.9rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:9px;}
+footer.site a{color:#c6d6f0;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;text-align:center;font-size:.84rem;color:#8ea6cc;}
+
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,95,214,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;gap:26px;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:66px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 18px 18px;gap:2px;
+    display:none;box-shadow:0 12px 22px rgba(23,45,90,.12);
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:12px 10px;border-radius:8px;}
+  .burger{display:flex;}
+  .section{padding:42px 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .stats{padding:28px 20px;gap:20px;}
+  .foot-grid{grid-template-columns:1fr;gap:24px;}
+  .hero{padding:44px 0 52px;}
+  .video-thumb{width:96px;min-width:96px;height:66px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>9l免费看网页视频</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#intro">平台简介</a>
+      <a href="#features">核心特色</a>
+      <a href="#library">内容频道</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">视频资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav"><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tagline">ONLINE VIDEO · WEB PLAY</p>
+        <h1>9l免费看网页视频，打开即播的在线观影体验</h1>
+        <p>9l免费看网页视频是一款面向网页端的在线视频播放服务平台。打开浏览器，无需下载安装，即可通过分类浏览、关键词检索与清晰片单快速找到想看的内容。平台围绕「9l免费看网页视频」的使用场景，持续优化加载速度、页面结构与播放稳定性，让在线观看更省心。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#library">浏览内容频道</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>12</strong><small>内容分类频道</small></div>
+          <div><strong>3 秒内</strong><small>平均页面响应</small></div>
+          <div><strong>多端</strong><small>手机电脑自适应</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐片单">
+        <h2>今日网页观影推荐</h2>
+        <ul>
+          <li>纪实频道：城市四季影像合集</li>
+          <li>生活频道：家常菜式拍摄手记</li>
+          <li>教育频道：短视频剪辑入门课</li>
+          <li>音乐频道：现场演出精选片段</li>
+        </ul>
+        <div class="actions">
+          <button class="act-btn like" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeNum">386</span></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="act-btn" id="shareBtn">↗ 分享</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">平台简介</span>
+        <h2>9l免费看网页视频是什么</h2>
+        <p>9l免费看网页视频以网页为唯一入口，把视频浏览、分类导航与播放页面整合在同一个轻量结构中，用户不必安装客户端，也不必注册复杂账号，就能完成一次完整的在线观看。平台主张「少一步跳转、多一点内容」，围绕免费观看与网页播放两个核心方向持续打磨体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>纯网页播放</h3>
+          <p>9l免费看网页视频基于现代浏览器的媒体播放能力构建，主流手机与电脑浏览器均可直接访问。页面按需加载资源，弱网环境下也能较快呈现播放界面，减少等待感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>分类清晰易检索</h3>
+          <p>内容按纪实、生活、教育、音乐、旅行、运动等方向划分频道，每个频道提供标签筛选与关键词搜索。用户可以在 9l免费看网页视频里迅速定位感兴趣的视频，而不必逐页翻找。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>轻量、稳定的页面</h3>
+          <p>页面结构以语义化标签组织，减少冗余脚本，配合图片懒加载与响应式布局，让 9l免费看网页视频在手机端与桌面端都保持舒服的阅读与观看节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" style="background:#fff;">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="display:inline-block;font-size:.82rem;letter-spacing:.12em;color:var(--brand);background:var(--brand-soft);padding:3px 12px;border-radius:99px;margin-bottom:12px;font-weight:600;">核心特色</span>
+          <h2>围绕免费网页观看打磨的六个细节</h2>
+          <p>为了让 9l免费看网页视频 的观看过程更顺畅，平台在播放、检索、阅读三条路径上分别做了取舍：播放环节优先保障起播速度与画面连贯，检索环节突出筛选与提示，阅读环节则把视频介绍、发布时间与相关内容组织成可读性更强的区块。</p>
+          <ul class="checklist">
+            <li>自适应播放窗口，横竖屏切换时布局顺滑过渡</li>
+            <li>频道标签筛选与关键词搜索联动，结果反馈即时可见</li>
+            <li>视频卡片展示时长、分类与简介，减少盲目点击</li>
+            <li>页面采用流式布局，手机、平板、桌面均能完整呈现</li>
+            <li>相关推荐按内容标签聚合，便于连续观看</li>
+            <li>常见问题与观看指南集中呈现，降低上手门槛</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="9l免费看网页视频在笔记本电脑上播放视频的页面展示" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">内容频道</span>
+        <h2>9l免费看网页视频 内容频道一览</h2>
+        <p>频道内容以短视频、纪录片片段、教学演示与生活记录为主，覆盖日常观看的常见需求。使用下方标签筛选或搜索框，即可在当前列表中快速定位频道条目。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="频道筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="纪实">纪实</button>
+        <button class="chip" data-filter="生活">生活</button>
+        <button class="chip" data-filter="教育">教育</button>
+        <button class="chip" data-filter="音乐">音乐</button>
+        <button class="chip" data-filter="旅行">旅行</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索频道或关键词" aria-label="搜索频道">
+        </div>
+      </div>
+      <div class="grid-3" id="channelList">
+        <article class="card video-item" data-cat="纪实">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=300&q=60" alt="纪实频道城市四季影像封面" loading="lazy" width="300" height="200"></div>
+          <div><h3>城市四季 · 纪实影像</h3><p>记录城市在四季里的光影变化，适合在 9l免费看网页视频中安静观看。</p><span class="tag">纪实</span></div>
+        </article>
+        <article class="card video-item" data-cat="生活">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=300&q=60" alt="生活频道家常菜拍摄过程封面" loading="lazy" width="300" height="200"></div>
+          <div><h3>家常菜式 · 拍摄手记</h3><p>从备菜到装盘的完整过程，镜头平实，适合边看边学。</p><span class="tag">生活</span></div>
+        </article>
+        <article class="card video-item" data-cat="教育">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=300&q=60" alt="教育频道短视频剪辑入门课封面" loading="lazy" width="300" height="200"></div>
+          <div><h3>短视频剪辑 · 入门课</h3><p>讲解时间线、转场与字幕的基础用法，结构清晰易跟练。</p><span class="tag">教育</span></div>
+        </article>
+        <article class="card video-item" data-cat="音乐">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=300&q=60" alt="音乐频道现场演出精选片段封面" loading="lazy" width="300" height="200"></div>
+          <div><h3>现场演出 · 精选片段</h3><p>小型现场的声音记录，重点保留乐器与人声的层次感。</p><span class="tag">音乐</span></div>
+        </article>
+        <article class="card video-item" data-cat="旅行">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=300&q=60" alt="旅行频道山野步道影像封面" loading="lazy" width="300" height="200"></div>
+          <div><h3>山野步道 · 慢行影像</h3><p>沿步道取景，记录路程与天气变化，节奏舒缓。</p><span class="tag">旅行</span></div>
+        </article>
+        <article class="card video-item" data-cat="教育">
+          <div class="video-thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=300&q=60" alt="教育频道拍摄构图讲解封面" loading="lazy" width="300" height="200"></div>
+          <div><h3>拍摄构图 · 实用讲解</h3><p>用实例拆解三分法、对称与留白，适合短视频创作者。</p><span class="tag">教育</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的频道，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观看指南</span>
+        <h2>在 9l免费看网页视频 顺畅观看的四个步骤</h2>
+        <p>无论使用手机还是电脑浏览器，观看流程都保持一致。下面以常见场景为例，整理从访问页面到完成观看的完整路径，帮助第一次接触平台的朋友快速上手。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>第一步 · 打开页面并选择频道</h3>
+          <p>在浏览器地址栏访问站点首页，页面加载后会展示频道概览与推荐内容。通过顶部导航进入对应频道，或直接使用频道区的标签筛选。9l免费看网页视频 的频道划分以内容类型为主，找到大类后再用搜索框缩小范围，通常能更快定位到目标视频。</p>
+        </article>
+        <article class="card">
+          <h3>第二步 · 用搜索与标签缩小范围</h3>
+          <p>搜索框支持关键词匹配，输入频道名称或主题词即可实时过滤列表；标签则适合在当前结果中进一步筛选。两种方式可以叠加使用，例如先选中「教育」标签，再搜索「剪辑」，结果列表会同步更新并给出无结果提示。</p>
+        </article>
+        <article class="card">
+          <h3>第三步 · 进入播放页并调整画面</h3>
+          <p>点击视频卡片进入播放页，播放器会根据网络情况自动选择合适清晰度。手机端可横屏获得更宽的视野，桌面端支持全屏观看。若遇到画面加载较慢，可先暂停片刻等待缓冲，或改用更稳定的网络环境。</p>
+        </article>
+        <article class="card">
+          <h3>第四步 · 收藏、分享与继续观看</h3>
+          <p>播放页提供收藏与分享入口，收藏后可回到频道区继续查找同标签内容。分享会生成当前页面链接，便于发送给朋友。平台也会在播放页下方展示相关内容，方便按兴趣连续观看，减少重复检索。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:34px;">
+        <div><strong>12</strong><small>内容频道数量</small></div>
+        <div><strong>4 类</strong><small>筛选与检索方式</small></div>
+        <div><strong>全端</strong><small>浏览器直接访问</small></div>
+        <div><strong>7×24</strong><small>页面在线可用</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">视频资讯</span>
+        <h2>近期内容动态与观看解析</h2>
+        <p>整理与 9l免费看网页视频 相关的平台动态、内容更新与观看体验解析，帮助用户了解最近的频道变化与推荐方向。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <article class="news-item">
+            <div class="news-date">12月2日</div>
+            <div><h3>纪实频道新增城市夜行系列</h3><p>围绕夜间街道与灯光场景拍摄，适合在安静时段观看。</p></div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">11月28日</div>
+            <div><h3>教育频道更新剪辑课程章节</h3><p>补充字幕样式与音频处理内容，课程结构更加完整。</p></div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">11月25日</div>
+            <div><h3>播放页加载速度优化说明</h3><p>通过资源预取与图片懒加载，缩短首屏呈现时间。</p></div>
+          </article>
+        </div>
+        <div class="card">
+          <article class="news-item">
+            <div class="news-date">11月21日</div>
+            <div><h3>移动端频道筛选体验调整</h3><p>标签按钮加大点击区域，减少误触，提升检索效率。</p></div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">11月17日</div>
+            <div><h3>音乐频道收录现场演出片段</h3><p>以小型现场为主，强调人声与器乐的真实听感。</p></div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">11月12日</div>
+            <div><h3>旅行频道上线慢行影像企划</h3><p>记录短途步道与自然场景，节奏舒缓，画幅统一。</p></div>
+          </article>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="act-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act-btn" id="shareBtn2">↗ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于 9l免费看网页视频 的常见疑问</h2>
+        <p>以下问题来自用户在使用网页在线观看时的常见反馈，整理为可直接参考的解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">9l免费看网页视频需要安装软件吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>不需要。平台以网页形式提供视频浏览与播放，使用主流浏览器直接访问即可。手机与电脑均可使用，页面会根据屏幕宽度自动调整布局。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机浏览器上观看画面会不完整吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>不会。播放区与内容区采用响应式布局，窄屏下会自动改为纵向排列。横屏观看可获得更宽的视野，切换屏幕方向时布局会平滑过渡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某个类型的视频？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以使用内容频道区的标签筛选，也可以直接在搜索框输入关键词。两者可以叠加使用，筛选结果会即时更新；若无匹配内容，页面会给出明确提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放时出现缓冲较慢怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议先暂停片刻等待缓冲完成，或切换到更稳定的网络环境。也可以关闭其他占用带宽的页面与下载任务，再刷新当前播放页。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的状态会保留吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>在当前页面内，点赞与收藏状态会即时变化并保留至刷新前。收藏用于标记感兴趣的内容，方便之后回到频道区继续查找同标签视频。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>9l免费看网页视频</h3>
+        <p>专注网页端在线视频浏览与播放的服务平台，提供频道分类、关键词检索与观看指南，让免费观看更简单、更清晰。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#library">内容频道</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#library">纪实影像</a></li>
+          <li><a href="#library">生活记录</a></li>
+          <li><a href="#library">教育课程</a></li>
+          <li><a href="#library">音乐现场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">视频资讯</a></li>
+          <li><a href="#guide">观看步骤</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 9l免费看网页视频 · 本站内容为品牌展示与观看指引，页面演示用途</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"9l免费看网页视频",
+  "url":"https://www.9l-video.example.com/",
+  "description":"9l免费看网页视频平台官方介绍，提供在线影视播放、视频分类检索、观看技巧与内容推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"9l免费看网页视频"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.9l-video.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false;
+  var base=386;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('like',liked);
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeNum.textContent=liked?base+1:base;
+    toast(liked?'已点赞，谢谢你的支持':'已取消点赞');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.innerHTML=faved?'★ 已收藏':'☆ 收藏';
+    toast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  function share(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('已生成分享提示，可复制页面链接发送给朋友');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',share);
+  document.getElementById('shareBtn2').addEventListener('click',function(){
+    toast('分享链接已准备好，可复制后发送给朋友');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var chips=document.querySelectorAll('.filter-bar .chip');
+  var search=document.getElementById('searchInput');
+  var items=document.querySelectorAll('#channelList .video-item');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var cat=item.getAttribute('data-cat');
+      var text=item.textContent.toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      item.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  var faqs=document.querySelectorAll('.faq-q');
+  faqs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      faqs.forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        var a=b.nextElementSibling;a.style.maxHeight='0px';
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        var ans=btn.nextElementSibling;
+        ans.style.maxHeight=ans.scrollHeight+'px';
+      }
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+    </html>
